@@ -1,0 +1,410 @@
+{
+  "model_name": "SpamShield TF-IDF Multinomial Naive Bayes",
+  "trained_at": "2026-12-24T16:23:50.537764+00:00",
+  "dataset": {
+    "name": "UCI SMS Spam Collection",
+    "source_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00228/smsspamcollection.zip",
+    "total_samples": 5574,
+    "unique_samples": 5160,
+    "duplicate_count": 414,
+    "ham_count": 4827,
+    "spam_count": 747,
+    "spam_ratio": 0.134,
+    "train_size": 4460,
+    "test_size": 1114,
+    "split_ratio": "80% train / 20% test (stratified, seed=42)"
+  },
+  "hyperparameters": {
+    "algorithm": "TF-IDF + Multinomial Naive Bayes",
+    "alpha": 0.25,
+    "min_df": 2,
+    "max_features": 4500,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "vocabulary_size": 4500,
+    "sklearn_joblib_exported": false
+  },
+  "metrics": {
+    "accuracy": 0.9874,
+    "precision": 0.9927,
+    "recall": 0.9128,
+    "f1_score": 0.951,
+    "specificity": 0.999,
+    "roc_auc": 0.9921,
+    "confusion_matrix": [
+      [
+        964,
+        1
+      ],
+      [
+        13,
+        136
+      ]
+    ],
+    "true_negatives": 964,
+    "false_positives": 1,
+    "false_negatives": 13,
+    "true_positives": 136,
+    "roc_curve": [
+      {
+        "fpr": 0.0,
+        "tpr": 0.0
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.3087
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.6309
+      },
+      {
+        "fpr": 0.0021,
+        "tpr": 0.9329
+      },
+      {
+        "fpr": 0.056,
+        "tpr": 0.9732
+      },
+      {
+        "fpr": 0.1005,
+        "tpr": 0.9799
+      },
+      {
+        "fpr": 0.1472,
+        "tpr": 0.9866
+      },
+      {
+        "fpr": 0.1938,
+        "tpr": 0.9866
+      },
+      {
+        "fpr": 0.2415,
+        "tpr": 0.9866
+      },
+      {
+        "fpr": 0.2902,
+        "tpr": 0.9866
+      },
+      {
+        "fpr": 0.3347,
+        "tpr": 0.9933
+      },
+      {
+        "fpr": 0.3865,
+        "tpr": 0.9933
+      },
+      {
+        "fpr": 0.4321,
+        "tpr": 0.9933
+      },
+      {
+        "fpr": 0.4777,
+        "tpr": 0.9933
+      },
+      {
+        "fpr": 0.5233,
+        "tpr": 0.9933
+      },
+      {
+        "fpr": 0.5689,
+        "tpr": 0.9933
+      },
+      {
+        "fpr": 0.6145,
+        "tpr": 0.9933
+      },
+      {
+        "fpr": 0.6591,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.7047,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.7503,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.7959,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.8435,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.8912,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.9451,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.9907,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      }
+    ]
+  },
+  "cross_validation": {
+    "folds": 5,
+    "mean_accuracy": 0.9853,
+    "mean_f1": 0.9426,
+    "fold_results": [
+      {
+        "fold": 1,
+        "accuracy": 0.9776,
+        "precision": 0.963,
+        "recall": 0.8667,
+        "f1_score": 0.9123
+      },
+      {
+        "fold": 2,
+        "accuracy": 0.9812,
+        "precision": 0.9924,
+        "recall": 0.8667,
+        "f1_score": 0.9253
+      },
+      {
+        "fold": 3,
+        "accuracy": 0.9856,
+        "precision": 0.9926,
+        "recall": 0.8993,
+        "f1_score": 0.9437
+      },
+      {
+        "fold": 4,
+        "accuracy": 0.9901,
+        "precision": 0.9792,
+        "recall": 0.9463,
+        "f1_score": 0.9625
+      },
+      {
+        "fold": 5,
+        "accuracy": 0.9919,
+        "precision": 0.9861,
+        "recall": 0.953,
+        "f1_score": 0.9693
+      }
+    ]
+  },
+  "top_spam_features": [
+    {
+      "token": "call phonetoken",
+      "log_odds": 5.1768,
+      "idf": 4.172
+    },
+    {
+      "token": "claim",
+      "log_odds": 5.0586,
+      "idf": 4.9258
+    },
+    {
+      "token": "prize",
+      "log_odds": 4.9456,
+      "idf": 5.1546
+    },
+    {
+      "token": "phonetoken",
+      "log_odds": 4.6484,
+      "idf": 3.6255
+    },
+    {
+      "token": "urltoken",
+      "log_odds": 4.5255,
+      "idf": 4.9605
+    },
+    {
+      "token": "currencytoken prize",
+      "log_odds": 4.5046,
+      "idf": 5.5745
+    },
+    {
+      "token": "ppm",
+      "log_odds": 4.3973,
+      "idf": 5.6655
+    },
+    {
+      "token": "guaranteed",
+      "log_odds": 4.3704,
+      "idf": 5.6896
+    },
+    {
+      "token": "tone",
+      "log_odds": 4.363,
+      "idf": 5.8768
+    },
+    {
+      "token": "currencytoken cash",
+      "log_odds": 4.3093,
+      "idf": 5.8478
+    },
+    {
+      "token": "pobox",
+      "log_odds": 4.2065,
+      "idf": 5.8768
+    },
+    {
+      "token": "ringtone",
+      "log_odds": 4.2017,
+      "idf": 6.2251
+    },
+    {
+      "token": "won currencytoken",
+      "log_odds": 4.1769,
+      "idf": 5.9374
+    },
+    {
+      "token": "cs",
+      "log_odds": 4.1551,
+      "idf": 5.8768
+    },
+    {
+      "token": "awarded",
+      "log_odds": 4.1116,
+      "idf": 6.0019
+    },
+    {
+      "token": "stop numtoken",
+      "log_odds": 4.0403,
+      "idf": 6.1843
+    }
+  ],
+  "top_ham_features": [
+    {
+      "token": "gt",
+      "log_odds": -4.1883,
+      "idf": 4.1614
+    },
+    {
+      "token": "lt",
+      "log_odds": -4.1651,
+      "idf": 4.172
+    },
+    {
+      "token": "lt gt",
+      "log_odds": -4.0841,
+      "idf": 4.2851
+    },
+    {
+      "token": "later",
+      "log_odds": -3.8953,
+      "idf": 4.798
+    },
+    {
+      "token": "lor",
+      "log_odds": -3.8655,
+      "idf": 4.6582
+    },
+    {
+      "token": "home",
+      "log_odds": -3.4543,
+      "idf": 4.5511
+    },
+    {
+      "token": "lol",
+      "log_odds": -3.4271,
+      "idf": 5.4141
+    },
+    {
+      "token": "come",
+      "log_odds": -3.3547,
+      "idf": 4.2556
+    },
+    {
+      "token": "da",
+      "log_odds": -3.3371,
+      "idf": 4.7492
+    },
+    {
+      "token": "anything",
+      "log_odds": -3.3304,
+      "idf": 5.3427
+    },
+    {
+      "token": "already",
+      "log_odds": -3.3263,
+      "idf": 5.276
+    },
+    {
+      "token": "ask",
+      "log_odds": -3.3117,
+      "idf": 5.2135
+    },
+    {
+      "token": "something",
+      "log_odds": -3.3041,
+      "idf": 5.3427
+    },
+    {
+      "token": "happy",
+      "log_odds": -3.2781,
+      "idf": 5.1836
+    },
+    {
+      "token": "sure",
+      "log_odds": -3.2399,
+      "idf": 5.4141
+    },
+    {
+      "token": "said",
+      "log_odds": -3.2392,
+      "idf": 5.1836
+    }
+  ],
+  "sample_test_messages": {
+    "spam": [
+      {
+        "label": "spam",
+        "text": "Get ur 1st RINGTONE FREE NOW! Reply to this msg with TONE. Gr8 TOP 20 tones to your phone every week just \u00a31.50 per wk 2 opt out send STOP 08452810071 16",
+        "source": "UCI test split"
+      },
+      {
+        "label": "spam",
+        "text": "URGENT We are trying to contact you Last weekends draw shows u have won a \u00a31000 prize GUARANTEED Call 09064017295 Claim code K52 Valid 12hrs 150p pm",
+        "source": "UCI test split"
+      },
+      {
+        "label": "spam",
+        "text": "Rock yr chik. Get 100's of filthy films &XXX pics on yr phone now. rply FILTH to 69669. Saristar Ltd, E14 9YT 08701752560. 450p per 5 days. Stop2 cancel",
+        "source": "UCI test split"
+      },
+      {
+        "label": "spam",
+        "text": "You will be receiving this week's Triple Echo ringtone shortly. Enjoy it!",
+        "source": "UCI test split"
+      }
+    ],
+    "ham": [
+      {
+        "label": "ham",
+        "text": "Oic cos me n my sis got no lunch today my dad went out... So dunno whether 2 eat in sch or wat...",
+        "source": "UCI test split"
+      },
+      {
+        "label": "ham",
+        "text": "Let Ur Heart Be Ur Compass Ur Mind Ur Map Ur Soul Ur Guide And U Will Never loose in world....gnun - Sent via WAY2SMS.COM",
+        "source": "UCI test split"
+      },
+      {
+        "label": "ham",
+        "text": "Yes, princess. Are you going to make me moan?",
+        "source": "UCI test split"
+      },
+      {
+        "label": "ham",
+        "text": "No need to buy lunch for me.. I eat maggi mee..",
+        "source": "UCI test split"
+      }
+    ]
+  }
+}

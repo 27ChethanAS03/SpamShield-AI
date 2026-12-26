@@ -1,0 +1,46 @@
+{
+  "spam": [
+    {
+      "label": "spam",
+      "text": "Get ur 1st RINGTONE FREE NOW! Reply to this msg with TONE. Gr8 TOP 20 tones to your phone every week just \u00a31.50 per wk 2 opt out send STOP 08452810071 16",
+      "source": "UCI test split"
+    },
+    {
+      "label": "spam",
+      "text": "URGENT We are trying to contact you Last weekends draw shows u have won a \u00a31000 prize GUARANTEED Call 09064017295 Claim code K52 Valid 12hrs 150p pm",
+      "source": "UCI test split"
+    },
+    {
+      "label": "spam",
+      "text": "Rock yr chik. Get 100's of filthy films &XXX pics on yr phone now. rply FILTH to 69669. Saristar Ltd, E14 9YT 08701752560. 450p per 5 days. Stop2 cancel",
+      "source": "UCI test split"
+    },
+    {
+      "label": "spam",
+      "text": "You will be receiving this week's Triple Echo ringtone shortly. Enjoy it!",
+      "source": "UCI test split"
+    }
+  ],
+  "ham": [
+    {
+      "label": "ham",
+      "text": "Oic cos me n my sis got no lunch today my dad went out... So dunno whether 2 eat in sch or wat...",
+      "source": "UCI test split"
+    },
+    {
+      "label": "ham",
+      "text": "Let Ur Heart Be Ur Compass Ur Mind Ur Map Ur Soul Ur Guide And U Will Never loose in world....gnun - Sent via WAY2SMS.COM",
+      "source": "UCI test split"
+    },
+    {
+      "label": "ham",
+      "text": "Yes, princess. Are you going to make me moan?",
+      "source": "UCI test split"
+    },
+    {
+      "label": "ham",
+      "text": "No need to buy lunch for me.. I eat maggi mee..",
+      "source": "UCI test split"
+    }
+  ]
+}
